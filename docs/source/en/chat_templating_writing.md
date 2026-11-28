@@ -124,6 +124,7 @@ For reproducible evaluations, replace the call in a copy of the model's template
 `benchmark_date`, then pass the modified template and a fixed value to `apply_chat_template()`.
 Format the value as the original template would, for example
 `tokenizer.apply_chat_template(messages, chat_template=template, benchmark_date="10 February 2025")`.
+For measured changes in benchmark answers, see [The Date You Didn’t Set](https://arxiv.org/pdf/2611.31254#page=5).
 
 ### Compatibility with non-Python Jinja
 
