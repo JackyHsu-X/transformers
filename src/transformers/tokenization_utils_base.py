@@ -3064,6 +3064,8 @@ class PreTrainedTokenizerBase(PushToHubMixin):
         Templates that call `strftime_now()` can produce different inputs for the same conversation at different times.
         See the [chat template writing guide](https://huggingface.co/docs/transformers/main/en/chat_templating_writing#special-variables-and-callables)
         for how to use a fixed date in evaluations.
+        For measured changes in benchmark answers, see
+        [Table 2 of The Date You Didn’t Set](https://arxiv.org/pdf/2611.31254#page=5).
 
         Args:
             conversation (Union[list[dict[str, str]], list[list[dict[str, str]]]]): A list of dicts
